@@ -54,6 +54,13 @@ Through my work at Grama One and Digital Seva, I've handled over 1,000 applicati
 
 ### Applications and corrections
 
+<picture>
+  <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="assets/screenshots/catalogue-mobile-dark.webp">
+  <source media="(max-width: 540px)" srcset="assets/screenshots/catalogue-mobile.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/catalogue-dark.webp">
+  <img src="assets/screenshots/catalogue.webp" width="100%" alt="New PAN Card applications and corrections, Indian Passport applications and reissues, a combined Income &amp; Caste Certificate application, Aadhaar address updates, Voter ID registration and updates, SSP and NSP scholarships, and other online applications">
+</picture>
+
 I help with new PAN Cards and corrections, Indian Passport applications and reissues, and the combined Income & Caste Certificate application. I also help with Voter ID registration and updates, SSP and NSP scholarship applications and other online forms.
 
 For Aadhaar, I can help with address updates. For an Aadhaar name correction, I explain how to contact an authorised Aadhaar centre. I don't make that change myself.
